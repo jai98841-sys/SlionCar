@@ -1,0 +1,8 @@
+{
+  "name": "Remix: MerlionCareers",
+  "description": "Intelligent job search and application tracker matching high-skilled global tech talent with visa-sponsored roles in Singapore.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
